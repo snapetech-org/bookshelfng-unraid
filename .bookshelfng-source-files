@@ -2043,6 +2043,7 @@ release-notes/2026-11-13-freebsd-runtime-pack-build.md
 release-notes/2026-11-13-freebsd-runtime-pack-condition.md
 release-notes/2026-11-13-freebsd-runtime-pdb-warning.md
 release-notes/2026-11-18-dotnet-11.md
+release-notes/2026-12-08-container-busybox-cve.md
 release-notes/2026-12-08-dependabot-updates.md
 release-notes/2026-12-08-dependency-security-refresh.md
 release-notes/2026-12-08-release-empty-tag-guard.md
